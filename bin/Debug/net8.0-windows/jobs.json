@@ -1,0 +1,22 @@
+[
+  {
+    "Id": "4fbc3b8b-caa8-4b28-abee-0c8f9c0d2a88",
+    "Name": "Ti\u00EAn Sinh Tu Ti\u00EAn",
+    "Type": "JavaScript",
+    "FilePath": "F:\\ai\\playwright\\auto-animehay.js",
+    "Arguments": "",
+    "WorkingDirectory": "F:\\ai\\playwright",
+    "ScheduleType": "Once",
+    "ScheduleConfig": {
+      "RunAt": "2026-05-10T05:25:00.941+07:00",
+      "IntervalMinutes": 0,
+      "WeekDays": [],
+      "TimeOfDay": "08:00"
+    },
+    "TimeoutSeconds": 60,
+    "Enabled": true,
+    "Notes": "",
+    "LastRun": null,
+    "LastResult": null
+  }
+]

@@ -1,0 +1,16 @@
+F:\ai\task-scheduler\bin\Debug\net8.0-windows\TaskScheduler.exe
+F:\ai\task-scheduler\bin\Debug\net8.0-windows\TaskScheduler.deps.json
+F:\ai\task-scheduler\bin\Debug\net8.0-windows\TaskScheduler.runtimeconfig.json
+F:\ai\task-scheduler\bin\Debug\net8.0-windows\TaskScheduler.dll
+F:\ai\task-scheduler\bin\Debug\net8.0-windows\TaskScheduler.pdb
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\TaskSchedulerApp.GeneratedMSBuildEditorConfig.editorconfig
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\TaskSchedulerApp.AssemblyInfoInputs.cache
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\TaskSchedulerApp.AssemblyInfo.cs
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\TaskSchedulerApp.csproj.CoreCompileInputs.cache
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\TaskScheduler.dll
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\refint\TaskScheduler.dll
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\TaskScheduler.pdb
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\TaskSchedulerApp.genruntimeconfig.cache
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\ref\TaskScheduler.dll
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\TaskSchedulerApp.MainForm.resources
+F:\ai\task-scheduler\obj\Debug\net8.0-windows\TaskSchedulerApp.csproj.GenerateResource.cache

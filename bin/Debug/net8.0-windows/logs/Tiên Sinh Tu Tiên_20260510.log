@@ -1,0 +1,27 @@
+[05:25:01] === Job 'Tiên Sinh Tu Tiên' started at 2026-05-10 05:25:01 ===
+[05:25:07] [2026-05-09 22:25:07] Bắt đầu chạy auto-animehay
+[05:25:08] [2026-05-09 22:25:08] >>> Bắt đầu: Đăng nhập / đảm bảo session
+[05:25:08] [2026-05-09 22:25:08] Chưa đăng nhập / session hết hạn — tiến hành login
+[05:25:09] [ERR] [2026-05-09 22:25:09] [WARN] Bước "Đăng nhập / đảm bảo session" gặp lỗi, bỏ qua và tiếp tục: apiRequestContext.post: read ECONNRESET
+[05:25:09] [ERR] Call log:
+[05:25:09] [ERR] [2m  - → POST https://animehay01.site/dang-nhap[22m
+[05:25:09] [ERR] [2m    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36[22m
+[05:25:09] [ERR] [2m    - accept: */*[22m
+[05:25:09] [ERR] [2m    - accept-encoding: gzip,deflate,br[22m
+[05:25:09] [ERR] [2m    - content-type: multipart/form-data; boundary=----WebKitFormBoundarySAnZFcRRqqDrtaSB[22m
+[05:25:09] [ERR] [2m    - content-length: 464[22m
+[05:25:09] [ERR] [2m    - cookie: dlg=%5B57704%2C%227b78cf27ae7549be4f2a5c29b23f2394faa5a084f239fc64a99df121a0c0263b%22%2Cnull%2C%22v2%22%5D; _ga=GA1.1.1852368972.1778229933; _ga_D3CZ8YEMP3=GS2.1.s1778232101$o2$g1$t1778232103$j58$l0$h0[22m
+[05:25:09] [ERR] 
+[05:25:09] [2026-05-09 22:25:09] >>> Bắt đầu: Truy cập trang chủ
+[05:25:16] [2026-05-09 22:25:16] >>> Bắt đầu: Đọc thông báo (mark all read)
+[05:25:16] [ERR] Call log:
+[05:25:16] [ERR] [2m  - navigating to "https://animehay01.site/", waiting until "domcontentloaded"[22m
+[05:25:16] [ERR] 
+[05:25:16] [ERR] [2026-05-09 22:25:16] [WARN] Bước "Đọc thông báo (mark all read)" gặp lỗi, bỏ qua và tiếp tục: page.goto: net::ERR_CONNECTION_RESET at https://animehay01.site/thong-bao
+[05:25:16] [ERR] Call log:
+[05:25:16] [ERR] [2m  - navigating to "https://animehay01.site/thong-bao", waiting until "domcontentloaded"[22m
+[05:25:16] [ERR] 
+[05:25:16] [2026-05-09 22:25:16] Kết thúc. Exit code = 0
+[05:25:16] [EXIT] Code = 0
+[05:25:16] === Job 'Tiên Sinh Tu Tiên' finished: Success ===
+[05:25:16] 
